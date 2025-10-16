@@ -1,0 +1,40 @@
+/* external css */
+.hero {
+  background-color: #000b58;
+  color: #fdeb9e;
+  border: 2px solid red;
+  margin-bottom: 20px;
+  padding: 50px;
+}
+
+.btn {
+  /* padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 10px;
+  padding-bottom: 10px; */
+  /* padding: 20px 20px 20px 20px; */ /* padding: top right bottom left*/
+
+  /*padding: 20px 20px 0;*/ /* padding: top left-right bottom*/
+  padding: 10px 20px; /*padding: top-bottom left-right*/
+
+  background-color: green;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border-color: #000b58;
+  border-radius: 5px;
+}
+
+.circle {
+  width: 200px;
+  height: 200px;
+  background-color: #000b58;
+  margin-top: 20px;
+  border-radius: 50%;
+}
+
+/* 1. important
+2. inline css
+3. id selectior
+4. class selector 
+5. element name selector */
